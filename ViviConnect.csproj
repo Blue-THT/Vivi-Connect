@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>Vivi Connect</AssemblyName><Version>1.5.0-beta</Version><FileVersion>1.5.0.0</FileVersion><RuntimeFrameworkVersion>10.0.16</RuntimeFrameworkVersion><RepositoryType>git</RepositoryType><DebugType>none</DebugType><DebugSymbols>false</DebugSymbols><Deterministic>true</Deterministic><ContinuousIntegrationBuild>true</ContinuousIntegrationBuild><Product>Vivi Connect</Product><Company>Blue THT</Company><Authors>Blue THT</Authors><Copyright>Copyright (c) 2026 Blue THT</Copyright><Description>Vivi Connect - Network Control Center</Description>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <StartupObject>ViviConnect.Program</StartupObject>
+    <NuGetAudit>true</NuGetAudit>
+    <ApplicationIcon>ViviConnect.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup><None Update="ViviConnect.ico" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+</Project>
+
+

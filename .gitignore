@@ -1,0 +1,30 @@
+# Build products and local tools
+bin/
+obj/
+publish/
+release*/
+dist/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+.vs/
+.idea/
+.dotnet/
+# User-specific data, logs and network configurations
+settings*.json
+learned-vpns.json*
+zapret-history.json*
+*.log
+*.tmp
+*.backup
+*.conf
+*.ovpn
+*.pem
+*.pfx
+*.key
+.env
+# Allow documented synthetic preview files under docs/
+preview*.png
